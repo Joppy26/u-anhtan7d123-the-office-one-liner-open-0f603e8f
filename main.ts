@@ -7,7 +7,7 @@ import { mkdirSync, writeFileSync } from "node:fs";
 import { dirname, join } from "node:path";
 
 const ENTRY =
-  "My manager said the promotion process is transparent, then sent the criteria in a spreadsheet with three locked tabs and a password nobody remembers.";
+  "My manager said promotions are transparent, then sent the criteria in a spreadsheet with three locked tabs and a password nobody remembers.";
 
 const outDir = process.env.OUTPUT_DIR ?? "/output";
 mkdirSync(outDir, { recursive: true });
